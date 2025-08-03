@@ -1,70 +1,83 @@
-# Getting Started with Create React App
+# 📒 Personal Notes App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Aplikasi Catatan Pribadi berbasis Web menggunakan **React** dan **RESTful API** dari Dicoding. Aplikasi ini memungkinkan pengguna untuk membuat, melihat, mengarsipkan, dan menghapus catatan secara aman setelah melakukan autentikasi. Tersedia fitur tema gelap/terang serta dukungan multi-bahasa (opsional).
 
-## Available Scripts
+## 🔗 Live Demo
+👉 [Coba Aplikasinya di Sini](https://personal-notes-app-lime.vercel.app/)
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🚀 Fitur Utama
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### ✅ 1. RESTful API
+Menggunakan API dari [Dicoding Notes API](https://notes-api.dicoding.dev/v1) untuk:
+- Registrasi dan login pengguna
+- Mendapatkan daftar catatan
+- Menampilkan detail catatan
+- Menambah dan menghapus catatan
+- Mengarsipkan dan membatalkan arsip catatan (opsional)
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### ✅ 2. Registrasi dan Autentikasi
+- Halaman khusus untuk **registrasi** pengguna (nama, email, password)
+- Halaman **login** dengan email dan password
+- **Token disimpan di localStorage**
+- State pengguna tersimpan dan dikenali sepanjang sesi
+- Tombol **Logout** tersedia untuk keluar dari aplikasi
 
-### `npm test`
+### ✅ 3. Proteksi Fitur Catatan
+- Hanya pengguna yang sudah login dapat mengakses halaman catatan
+- Otentikasi dicek sebelum menampilkan catatan pengguna
+- Pengguna yang belum login hanya dapat melihat halaman login/registrasi
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### ✅ 4. Ubah Tema (Dark/Light Mode)
+- Tersedia tombol untuk mengubah tema terang ↔ gelap
+- Menggunakan **React Context** untuk pengelolaan tema
+- Perubahan disimpan di **localStorage**
 
-### `npm run build`
+### ✅ 5. React Hooks
+- Menggunakan **React Hooks** (`useState`, `useEffect`, dll) dalam berbagai komponen seperti:
+  - Registrasi
+  - Login
+  - Pengelolaan catatan
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### ✅ 6. Fitur Dasar Catatan
+- Halaman daftar catatan
+- Halaman detail catatan
+- Tambah catatan baru
+- Hapus catatan
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🌟 Fitur Opsional
 
-### `npm run eject`
+### 🌀 Indikator Loading
+- Menampilkan animasi atau teks loading ketika data sedang diambil dari API
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### 🌐 Ubah Bahasa
+- Tombol untuk mengganti bahasa aplikasi (Indonesia ↔ Inggris)
+- Menggunakan **React Context**
+- Bahasa pilihan disimpan di **localStorage**
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 📦 Teknologi & Tools
+- React
+- React Router DOM
+- Tailwind CSS *(opsional)*
+- RESTful API
+- Context API
+- LocalStorage
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+---
 
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [[https://personal-notes-app-lime.vercel.app](https://personal-notes-app-lime.vercel.app/)]
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 📋 Cara Menjalankan Aplikasi di Lokal
+1. Clone repositori ini:
+   ```bash
+   git clone https://github.com/vinaanurfauziah/personal-notes-app.git
+   cd personal-notes-app
+2. Install dependency:
+   ```bash
+   npm i
+4. Jalankan aplikasi:
+   ```bash
+   npm run dev
